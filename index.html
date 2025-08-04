@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nachhaltigkeitsindex Tool</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: 'Fira Sans', sans-serif;
+      color: #272727;
+    }
+    body {
+      margin: 0;
+      background-color: #fff;
+    }
+    header {
+      height: 90px;
+      background-color: #272727;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    nav {
+      display: flex;
+      gap: 60px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    nav a .icon {
+      background-color: #97af7b;
+      border-radius: 50%;
+      width: 24px;
+      height: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 14px;
+    }
+
+    nav a .icon i {
+      color: white;
+    }
+    .container {
+      padding: 90px 200px 60px 160px;
+    }
+    h1 {
+      font-size: 46px;
+      margin-bottom: 45px;
+      text-transform: uppercase;
+      text-align: center;
+    }
+    h2 {
+      font-size: 30px;
+      margin: 60px 0 20px 0;
+    }
+    p {
+      font-size: 16px;
+      line-height: 1.5;
+    }
+    .center-text {
+      text-align: center;
+    }
+    .divider {
+      margin: 60px 0 30px 0;
+      border-top: 1px solid #ccc;
+    }
+    .right-align {
+      text-align: right;
+    }
+    .link-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      font-size: 16px;
+    }
+    .link-list a {
+      text-decoration: none;
+      color: #272727;
+    }
+    .link-list a:hover {
+      text-decoration: underline;
+    }
+    .contact-section {
+      padding-top: 90px;
+    }
+    .contact-details {
+      font-size: 16px;
+      line-height: 1.7;
+    }
+    .contact-details .gap {
+      margin-top: 15px;
+    }
+  @media (max-width: 768px) {
+  .container {
+    padding: 60px 30px 40px 30px;
+  }
+  nav {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+  nav a {
+    font-size: 16px;
+  }
+  .link-list {
+    font-size: 14px;
+  }
+  .contact-details {
+    font-size: 14px;
+  }
+  #measureContainer > div {
+    max-width: 100%;
+  }
+  label {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 8px !important;
+  }
+  label input[type="checkbox"] {
+    margin-top: 0;
+  }
+}
+</style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="#index"><span class="icon"><i class="fas fa-check"></i></span> Nachhaltigkeitscheck</a>
+      <a href="#empfehlungen"><span class="icon"><i class="fas fa-star"></i></span> Handlungsempfehlungen</a>
+      <a href="#kontakt"><span class="icon"><i class="fas fa-envelope"></i></span> Kontakt</a>
+    </nav>
+  </header>
+
+  <!-- Hier folgen die vollständigen Inhalte für alle drei Seiten -->
+  <!-- Seite 1: Nachhaltigkeitscheck -->
+  <main class="container" id="index">
+    <h1>ÖKOLOGISCHER WIRKUNGSINDEX</h1>
+    <p class="center-text">
+      Großveranstaltungen (wie z. B. eine Bundesgartenschau) können wichtige Katalysatoren für die nachhaltige und langfristige Entwicklung einer Stadt sein. Doch wie lässt sich messen, welchen ökologischen Mehrwert ein Event wirklich hinterlässt?
+      <br><br>
+      Ziel dieses Online-Tools ist es, einen Indikator für diese langfristigen ökologischen Auswirkungen zu liefern, um damit Entscheidungsprozesse gezielt zu unterstützen und nachhaltiger zu gestalten. Basis dafür ist ein Katalog von 20 Maßnahmen, welche sich nachweislich positiv auf ein langfristig ökologisches Stadtumfeld auswirken und im Zuge einer Großveranstaltung umgesetzt werden können.
+      <br><br>
+      Jede Maßnahme ist mit einer Punktzahl versehen und damit Basis für den berechneten Indexwert.
+      <br><br>
+      So entsteht auf einen Blick eine Einschätzung, wie positiv sich ein Event langfristig auf die Umwelt der Stadt auswirken kann - transparent, vergleichbar und unmittelbar.
+    </p>
+    <div class="divider"></div>
+    <h2>Wie es funktioniert</h2>
+    <p><i class="fas fa-check-circle"></i> Maßnahme(n) auswählen &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <i class="fas fa-clipboard-check"></i> Ergebnis erhalten</p>
+    <h2>Wie gestaltet man eine Event-Legacy ökologisch nachhaltig?</h2>
+    <p>
+      Eine ökologisch nachhaltige Eventlegacy (zu deutsch Vermächtnis oder Erbe), entsteht dann, wenn bereits in der Planung mitbedacht wird, was das Event langfristig für die Stadt hinterlässt. Dabei gilt es, ein ganzheitliches Konzept mit klar definierten Nachnutzungsstrategien für Flächen, Infrastruktur und Gebäude zu entwickeln.
+      <br><br>
+      Entscheidend ist die Frage: Was bringt eine Maßnahme während des Events – und was leistet sie danach? Nur wenn beide Perspektiven berücksichtigt werden, entsteht ein echter Mehrwert.
+      <br><br>
+      Mehr dazu im Bereich Handlungsempfehlungen.
+    </p>
+    <h2>Maßnahmenauswahl</h2>
+    <p style="font-size:13px;">Wählen Sie bitte alle geplanten Maßnahmen aus, die im Rahmen Ihrer Veranstaltung umgesetzt werden sollen.</p>
+    <div id="measureContainer"></div>
+<div id="indexDisplay" class="center-text" style="font-size: 25px; margin-top: 60px;">Index: 0%</div>
+<div id="indexComment" class="center-text" style="font-size: 16px; margin-top: 30px;"></div>
+<script>
+  const measures = [
+  { title: "Ausbau des öffentlichen Personennahverkehrs (ÖPNV)", desc: "z.B. Etablierung neuer Buslinien, Bahnverbindungen, Haltestellen", points: 3 },
+  { title: "Ausbau Radwegenetz und Infrastruktur", desc: "z.B. Etablierung/Bau/Instandsetzung von Radwegen, Fahrrad-Ampeln, Abstellplätzen", points: 3 },
+  { title: "Ausbau von Fußgängerzonen", desc: "z.B. Etablierung/Bau/Instandsetzung von Gehwegen und Fußgängerzonen, physische Abtrennungen zwischen Auto-/Fahrradstraßen und Gehwegen", points: 1 },
+  { title: "Verkehrsberuhigte Bereiche / Autorestriktionen", desc: "z.B. Etablierung von autofreien Zonen in Innenstädten oder Parkanlagen, Umsetzung von verkehrsberuhigten Bereichen (Schrittgeschwindigkeit oder andere Tempobegrenzungen)", points: 2 },
+  { title: "Intelligente Verkehrssteuerung (Smart City)", desc: "z.B. Verkehrs- & Ampelsteuerungssysteme durch Bodensensoren, Apps und digitale Leitsysteme für freistehende Parkplätze, Stausregelsysteme", points: 1 },
+  { title: "Installation von E-Ladestationen", desc: "z.B. auf/in öffentlichen Parkhäusern und Parkflächen", points: 1 },
+  { title: "Ökologischer, klimaneutraler Wohn- und Siedlungsbau", desc: "z.B. ökologische, klimaneutrale Bauprojekte mit hoher Energieeffizienz, ökologischen Baustoffen und Nachverdichtung", points: 2 },
+  { title: "Reaktivierung von Brach- und Industrieflächen", desc: "z.B. durch effiziente Nachnutzung oder Aufbruch versiegelter Flächen & Gebäudestrukturen", points: 2 },
+  { title: "Bau klimaneutraler, energieeffizienter Veranstaltungsstätten", desc: "zur langfristigen, multifunktionalen Nachnutzung", points: 1 },
+  { title: "Regionale Erweiterungen", desc: "z.B. der Ausbau und die Erweiterung von Hafen-Arealen oder bestimmten Stadtteilen/Siedlungen um Infrastruktur und Versorgungsnetze (Restaurants, Tagesstätten etc.)", points: 1 },
+  { title: "Anlage von Grünflächen, -korridoren & Naherholungsorten", desc: "z.B. Begrünung bestimmter Areale (Kreisverkehr, Verkehrsinseln, städtische Freiflächen), Anlage von Stadtparks, Fassadenbegrünung", points: 3 },
+  { title: "Pflanzen von Bäumen im Stadtgebiet", desc: "z.B. Anlage von Baum-Alleen an Straßen, Pflanzen von Bäumen in bestimmten Arealen (Kreisverkehr, Verkehrsinseln, städtische Freiflächen)", points: 3 },
+  { title: "Anlage von Frischluftschneisen", desc: "z.B. durch Abriss oder Umsiedlung bestehender Gebäude- und Industriestrukturen, die den Luftaustausch beeinträchtigen", points: 2 },
+  { title: "Urbanes Wassermanagement", desc: "z.B. öffentlich zugängliche Trinkwasserbrunnen, Wasserspiele, Kühlzellen", points: 2 },
+  { title: "Anlage von Wasserflächen", desc: "z.B. Seen, Wasser-/Regenbecken, Flussleitungen", points: 2 },
+  { title: "Dauerhafte Recyclingstationen & Abfallmanagement", desc: "z.B. Etablierung verlässlicher Recyclingmanagementsysteme, (zusätzliche) Platzierung von Mülleimern und Recyclingstationen", points: 1 },
+  { title: "Energieeffiziente Straßen- und Flächenbeleuchtung", desc: "z.B. durch klima-effiziente Lampen oder intelligente Bewegungssensorik", points: 1 },
+  { title: "Rückbau oder Umnutzung bestehender Straßenflächen", desc: "z.B. bestehende Autospuren reduzieren und Fahrradspuren ergänzen, Straßenflächen (Versiegelung) aufbrechen und umleiten", points: 3 },
+  { title: "Revitalisierung von Ufern und Landschaften", desc: "z.B. Aufbruch versiegelter Flächen und Straßen in Ufernähe, Anlage von Uferwiesen oder Stegen, Renaturierungsmaßnahmen", points: 2 },
+  { title: "Rehabilitation von belasteten Gewässern und Flächen", desc: "z.B. durch Renaturierung, Säuberung/Abfallbeseitigung, Bodensanierung", points: 3 }
+];
+
+  const container = document.getElementById("measureContainer");
+
+  measures.forEach((m, i) => {
+    const number = i + 1;
+    const wrapper = document.createElement("div");
+    wrapper.style.border = "2px solid #97af7b";
+    wrapper.style.borderRadius = "10px";
+    wrapper.style.padding = "10px";
+    wrapper.style.marginBottom = "25px";
+    wrapper.style.display = "flex";
+    wrapper.style.flexDirection = "column";
+    wrapper.style.maxWidth = "1060px";
+
+    const label = document.createElement("label");
+    label.style.display = "flex";
+    label.style.flexDirection = "row";
+    const textContainer = document.createElement("div");
+    textContainer.style.display = "flex";
+    textContainer.style.flexDirection = "column";
+    label.style.fontSize = "13px";
+    label.style.alignItems = "flex-start";
+    label.style.gap = "12px";
+    const checkbox = document.createElement("input");
+    checkbox.type = "checkbox";
+    checkbox.style.appearance = "none";
+    checkbox.style.width = "20px";
+    checkbox.style.height = "20px";
+    checkbox.style.border = "2px solid #97af7b";
+    checkbox.style.borderRadius = "4px";
+    checkbox.style.backgroundColor = "white";
+    checkbox.style.cursor = "pointer";
+    checkbox.style.position = "relative";
+    checkbox.style.marginTop = "4px";
+
+    checkbox.addEventListener("change", function() {
+      if (this.checked) {
+        this.style.backgroundColor = "#97af7b";
+        this.style.backgroundImage = "url('data:image/svg+xml;utf8,<svg fill=\"white\" viewBox=\"0 0 20 20\" xmlns=\"http://www.w3.org/2000/svg\"><path fill-rule=\"evenodd\" d=\"M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z\" clip-rule=\"evenodd\"/></svg>')";
+        this.style.backgroundRepeat = "no-repeat";
+        this.style.backgroundPosition = "center";
+      } else {
+        this.style.backgroundColor = "white";
+        this.style.backgroundImage = "none";
+      }
+    });
+    checkbox.value = m.points;
+    checkbox.style.marginBottom = "8px";
+
+    const title = document.createElement("strong");
+    title.style.fontSize = "15px";
+    title.innerText = `${number}. ${m.title}`;
+    const desc = document.createElement("span");
+    desc.innerText = m.desc;
+    desc.style.fontSize = "14px";
+    desc.style.fontWeight = "normal";
+
+    label.appendChild(checkbox);
+    textContainer.appendChild(title);
+    textContainer.appendChild(desc);
+    label.appendChild(textContainer);
+    wrapper.appendChild(label);
+    container.appendChild(wrapper);
+  });
+
+  document.addEventListener("change", () => {
+    const all = document.querySelectorAll("#measureContainer input[type=checkbox]");
+    let total = 0;
+    all.forEach(cb => { if(cb.checked) total += parseInt(cb.value); });
+    const index = Math.round((total / 39) * 100);
+    document.getElementById("indexDisplay").innerText = `Index: ${index}%`;
+
+    let comment = "";
+    if(index <= 25) {
+      comment = "Die Veranstaltung wirkt sich nicht in relevantem Maße auf die Stadt aus. Tipps zur ökologischen Event-Legacy gibt es bei den Handlungsempfehlungen.";
+    } else if(index <= 50) {
+      comment = "Hier gibt es noch Verbesserungsbedarf. Tipps zur ökologischen Event-Legacy gibt es bei den Handlungsempfehlungen.";
+    } else if(index <= 75) {
+      comment = "Gut! Die Veranstaltung setzt wichtige Maßnahmen für die ökologische Stadtentwicklung um und wird diese nachhaltig prägen. Weitere Tipps zur ökologischen Event-Legacy gibt es bei den Handlungsempfehlungen.";
+    } else {
+      comment = "Wunderbar! Die Veranstaltung setzt alle wichtigen Aspekte der nachhaltigen Stadtentwicklung um und wird diese noch lange nachhaltig prägen. Viel Erfolg bei der Umsetzung!";
+    }
+    document.getElementById("indexComment").innerText = comment;
+  });
+</script>
+  </main>
+
+  <!-- Seite 2: Handlungsempfehlungen -->
+  <main class="container" id="empfehlungen">
+    <h1>Handlungsempfehlungen</h1>
+    <p class="center-text">
+      Neben der Umsetzung möglichst vieler der hier aufgeführten Handlungsfelder ist vor allem das ganzheitliche (Nachnutzungs-) Konzept der umgesetzten Maßnahmen entscheidend für die langfristige städtische Nachwirkung. Eng aufeinander abgestimmte Teilprojekte, die ihre Begründung im Potenzial und Bedarf der jeweiligen Stadt finden, sind Schlüsselfaktoren für die erfolgreiche Umsetzung einer langfristig nachklingenden Veranstaltung.
+    </p>
+    <div class="divider"></div>
+    <h2>Wie gestaltet man eine ökologisch-nachhaltige Event-Legacy</h2>
+    <p>
+      Eine ökologisch nachhaltige Eventlegacy (zu deutsch Vermächtnis oder Erbe), entsteht dann, wenn bereits in der Planung mitbedacht wird, was das Event langfristig für die Stadt hinterlässt. Dabei gilt es, ein ganzheitliches Konzept mit klar definierten Nachnutzungsstrategien für Flächen, Infrastruktur und Gebäude zu entwickeln.
+      <br><br>
+      Entscheidend ist die Frage: Was bringt eine Maßnahme während des Events – und was leistet sie danach? Nur wenn beide Perspektiven berücksichtigt werden, entsteht ein echter Mehrwert.
+      <br><br>
+      Orientierung gibt hier vor allem der bereits bestehende Bedarf einer Stadt. Liegen beispielsweise Defizite an Grünraum und Naherholungsfläche vor, so sollte dies ein gewählter Fokus für die angestellten Maßnahmen sein. Hilfestellung leisten hier die sogenannten “SDGs für Kommunen”, welche konkret messbare Indikatoren für Städte leisten, um Defizite und Potenziale zu identifizieren und auszuschöpfen.
+    </p>
+    <h2>LAGA und BUGA als Best Practice Beispiele</h2>
+    <p>
+      Das Konzept der Gartenschau verankert in Ihrem Kern die Prinzipien der nachhaltigen Event-Legacy. Veranstaltet speziell, um städtische Räume nachhaltig zu verändern und zu prägen, leisten Landes- und Bundes- sowie internationale Gartenschauen wichtige Impulse und Projekte, die sich langfristig positiv auf die Gastgeberstädte auswirken.
+      <br><br>
+      Ein Blick in umgesetzte und geplante Konzepte solcher Veranstaltungen, gibt hilfreiche Orientierungspunkte und Best-Practice-Beispiele zur eigenen Umsetzung von Großveranstaltungen.
+    </p>
+    <h2>Verweise</h2>
+    <div class="link-list">
+      <a href="https://www.bertelsmann-stiftung.de/de/publikationen/publikation/did/sdg-indikatoren-fuer-kommunen-all-1" target="_blank">SDG-Indikatoren für Kommunen</a>
+      <a href="https://sdg-portal.de/de/" target="_blank">SDG Portal</a>
+      <a href="https://www.heilbronn.de/umwelt-mobilitaet/gruenes-heilbronn/buga-gelaende.html" target="_blank">BUGA Heilbronn 2019</a>
+      <a href="https://www.bundesgartenschau.de/buga-iga/buga-mannheim-2023/" target="_blank">BUGA Mannheim 2023</a>
+      <a href="https://www.landesgartenschau-neuss.de/park-gartenschau" target="_blank">LAGA Neuss 2026</a>
+    </div>
+  </main>
+
+  <!-- Seite 3: Kontakt -->
+  <main class="container contact-section" id="kontakt">
+    <h1>Kontakt</h1>
+    <p class="center-text">
+      Vielen Dank für die Nutzung und den Besuch dieser Website.
+      <br><br>
+      Dieses Online-Tool ist im Rahmen meiner Bachelorarbeit an der iba Heidelberg entstanden und soll ein Wegweiser für ökologische Event-Legacy sein. Die Arbeit soll dabei den Forschungsgegenstand der ökologisch-nachhaltigen Event-Legacy eröffnen und die erhebliche Forschungslücke auf diesem Gebiet aufzeigen.
+      <br><br>
+      Das Online-Tool ist hierbei nur ein erster Schritt in diese Richtung und stellt keine umfassende Bewertung dar.
+    </p>
+    <div class="divider"></div>
+    <div class="contact-details center-text">
+      Sarah Klement<br>
+      BA-Studentin, iba Heidelberg<br>
+      +49 1515 7301115<br>
+      sarah.klement@stud.ibadual.com
+      <div class="gap"></div>
+      iba | Duales Studium Heidelberg<br>
+      Mittermaierstr. 31, 69115 Heidelberg<br>
+      heidelberg@ibadual.com
+    </div>
+  </main>
+<footer style="height: 90px; background-color: #272727; display: flex; align-items: center; justify-content: space-between; padding: 0 50px;">
+  <p style="color: white; font-size: 14px; margin: 0;">Impressum: verantwortlich für den Inhalt dieser Seite ist Sarah Klement, BA-Studentin iba Heidelberg. Siehe Kontakt</p>
+  <p style="color: white; font-size: 14px; margin: 0;">Erstellt mit Hilfe von OpenAI</p>
+</footer>
+</body>
+</html>
